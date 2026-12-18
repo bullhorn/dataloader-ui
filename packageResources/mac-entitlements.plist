@@ -5,9 +5,15 @@
   outside of the app store, by uploading it for virus scanning by Apple. These entitlements define what
   the app requires in order to run. Google electron builder entitlements for more info.
   https://kilianvalkhof.com/2019/electron/notarizing-your-electron-application/
+
+  allow-jit is required by V8. Without it the app traps in v8::Isolate::Initialize at startup
+  (EXC_BREAKPOINT / SIGTRAP) once the hardened runtime is actually enforced, which only happens on a
+  signed build. See BH-102823.
 -->
-<plist>
+<plist version="1.0">
   <dict>
+    <key>com.apple.security.cs.allow-jit</key>
+    <true/>
     <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
     <true/>
   </dict>
