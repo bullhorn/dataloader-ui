@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [2.13.7](https://github.com/bullhorn/dataloader-app/compare/v2.13.6...v2.13.7) (2026-12-22)
+
+
+### Bug Fixes
+
+* **Load:** Fixed "Data Loader CLI is Missing!" on Windows — the installer was missing the bundled Data Loader CLI (BH-103036)
+* **Build:** Notarize with App Store Connect API key instead of Apple ID ([da7ce20](https://github.com/bullhorn/dataloader-app/commit/da7ce20a024e20ed2f98b12c8120f8caba475f5d))
+* **Build:** Stage the CLI jar on Windows and fail the build when it is missing ([962aebb](https://github.com/bullhorn/dataloader-app/commit/962aebbb5a47a5dec33cbc17fb85d36bd75e69ee))
+
 ### [2.13.6](https://github.com/bullhorn/dataloader-app/compare/v2.13.4...v2.13.6) (2026-09-30)
 
 
