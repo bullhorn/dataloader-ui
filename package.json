@@ -22,7 +22,7 @@
     "publish:win": "cd dist && electron-builder --win",
     "publish-always": "npm run publish -- --publish always",
     "serve": "electron dist/mainProcess.js --serve",
-    "stage": "copyfiles package*.json 'dataloader/**/*' dist && node packageResources/strip-mac-native-libs.js",
+    "stage": "copyfiles package*.json \"dataloader/**/*\" dist && node packageResources/verify-and-prepare-cli.js",
     "start": "npm run download && npm run build && npm run compile && npm run serve",
     "test": "ng serve",
     "precommit-msg": "echo 'Pre-commit checks...' && exit 0",
